@@ -3,7 +3,7 @@
 Application console simple pour gérer des tâches quotidiennes.
 Projet de Licence 1 – Outils collaboratifs avec Git / GitHub.
 
-**Auteurs :** NOM1 Prénom1, NOM2 Prénom2
+**Auteur :** Adem Bouatay
 
 ## Fonctionnalités
 
